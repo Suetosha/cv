@@ -1,167 +1,115 @@
 {
   "printButtonText": "Save as PDF",
-  "name": "Vladislav Potapov",
-  "jobTitle": "Senior Software Engineer",
+  "name": "Elizaveta Suetova",
+  "jobTitle": "Python Developer",
   "contacts": {
-    "email": "potapowvlad@gmail.com",
-    "Telegram": "Vlad_Potapov",
-    "LinkedIn": "vladislav-potapov-00b552259",
-    "GitHub": "TheUnforgivenOne"
+    "email": "lizasuetova@gmail.com",
+    "Telegram": "suetosha",
+    "LinkedIn": "elizaveta-suetova-6566042b6",
+    "GitHub": "Suetosha"
   },
   "summary": {
-    "title": "Summary",
+    "title": "About Me",
     "text": [
-      "Frontend engineer with 5 years of experience building scalable web applications (SPA, SSR, SSG) using modern JavaScript/TypeScript frameworks. Proven expertise in technical leadership, CI/CD implementation, and deploying solutions in AWS environments.",
-      "Currently focused on enhancing architectural skills and leveraging cloud technologies."
+      "Python developer specializing in backend systems with FastAPI and Telegram bots built with aiogram."
     ]
   },
   "keySkills": {
     "title": "Key Skills",
     "list": [
-      "TypeScript",
-      "React",
-      "Redux",
-      "GraphQL",
-      "Next.js",
-      "AWS",
-      "Jenkins",
-      "Terraform"
+      "Python",
+      "FastAPI",
+      "Django",
+      "DRF",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "SQLite",
+      "SQL",
+      "Docker",
+      "Redis",
+      "Celery",
+      "Aiogram"
     ]
   },
   "education": {
     "title": "Education",
     "list": [
       {
-        "title": "Master in Software Engineering",
-        "company": "ITMO University",
+        "title": "Specialist in Veterinary Medicine",
+        "company": "St. Petersburg State University of Veterinary Medicine",
         "location": "Saint Petersburg, Russia",
-        "duration": "2019-2021"
-      },
-      {
-        "title": "Bachelor in Information Systems and Technologies",
-        "company": "ITMO University",
-        "location": "Saint Petersburg, Russia",
-        "duration": "2015-2019"
+        "duration": "2017–2022"
       }
     ]
   },
   "languages": {
     "title": "Languages",
     "list": [
-      "Russian - Native",
-      "English - B2"
+      "Russian – Native",
+      "English – B1"
     ]
   },
   "workExperience": {
     "title": "Work Experience",
     "achievementsTitle": "Achievements",
-    "stackTitle": "Tech stack",
+    "stackTitle": "Technologies",
     "list": [
       {
-        "title": "Senior Software Engineer",
-        "company": "EPAM Systems",
-        "location": "Belgrade, Serbia",
-        "duration": "Feb 2024 – present",
+        "title": "Python Developer",
+        "company": "SkyNetpro",
+        "location": "Remote",
+        "duration": "November 2024 – July 2025",
         "details": {
-          "project": "A set of web applications and services for managing and transporting chemical substances between medical research laboratories.",
+          "project": "Development of a backend core and Telegram bots using FastAPI and aiogram",
           "achievements": [
-            "Led a team of 3 frontend developers, delivering and maintaining key React and Next.js applications",
-            "Built a unified CI/CD pipeline using Jenkins and Terraform for seamless deployment of all frontend apps to AWS ECS",
-            "Initiated and led the migration of two legacy applications to a modern tech stack (React + Redux)",
-            "Proposed and scoped a new web application, which was approved by the client and moved to active development"
+            "Developed a FastAPI-based backend system serving as the core for Telegram bot interactions.",
+            "Integrated the Robokassa payment system and configured Celery with Redis for background and scheduled tasks.",
+            "Deployed PostgreSQL on Yandex Cloud using SQLAlchemy ORM.",
+            "Configured deployment via Docker Compose and proxying through NGINX.",
+            "Implemented centralized logging via Yandex Cloud services.",
+            "Built Telegram bots using aiogram 3 with asynchronous logic and external API/CRM integrations.",
+            "Integrated the Together.ai LLM model for contextual dialogues and OpenAI Whisper API for voice message processing.",
+            "Worked with SQLite and PostgreSQL databases."
           ],
           "stack": [
-            "React",
-            "Next.js",
-            "Redux",
-            "Jenkins",
-            "Terraform",
-            "AWS",
-            "TypeScript"
+            "Python",
+            "FastAPI",
+            "Aiogram 3",
+            "SQLAlchemy",
+            "PostgreSQL",
+            "SQLite",
+            "Celery",
+            "Redis",
+            "Docker Compose",
+            "NGINX",
+            "Yandex Cloud",
+            "RoboKassa API",
+            "Together.ai API",
+            "OpenAI Whisper API"
           ]
         }
       },
       {
-        "title": "Senior Frontend Developer",
-        "company": "EPAM Systems",
-        "location": "Istanbul, Turkey",
-        "duration": "Dec 2022 – Mar 2024 (1 yr 4 mos)",
+        "title": "Python Developer",
+        "company": "Freelance",
+        "location": "Remote",
+        "duration": "March 2023 – November 2024 (1 year 9 months)",
         "details": {
-          "project": "Set of web applications for modeling relationships between database entities in medical research labs (e.g., Animal → has → Cage → has → Number) using a tree-graph editor. The system also enables entity creation and editing within connected databases.",
+          "project": "Development of web services and Telegram bots",
           "achievements": [
-            "Defined the tech stack and organized a monorepo (Yarn workspaces) with a custom UI Kit, speeding up development across apps",
-            "Developed a performant canvas-based (React-flow) tree graph editor for modeling complex relationships",
-            "Integrated Azure Active Directory for secure authentication across all applications"
+            "Developed a web service and Telegram bot for IMEI verification with JWT authentication. Implemented an HTTP API and Telegram integration using imeicheck.net.",
+            "Built a medical Telegram bot allowing users to book, view, and manage doctor appointments. Implemented FSM logic and an admin panel for managing slots, appointments, and user groups.",
+            "Developed a web application for creating and completing surveys, including question set management, data storage, and result analysis."
           ],
           "stack": [
-            "React",
-            "Apollo GraphQL",
-            "React-flow",
-            "Azure AD",
-            "TypeScript"
-          ]
-        }
-      },
-      {
-        "title": "Middle Frontend Developer",
-        "company": "EPAM Systems",
-        "location": "St. Peterburg, Russia (1 yr 2 mos)",
-        "duration": "Nov 2021 – Dec 2022",
-        "details": {
-          "project": "Web application for detecting diseases in CT and X-ray scans using a neural network.",
-          "achievements": [
-            "Developed a universal system for rendering forms and tables based on JSON schemas, improving reusability and maintainability",
-            "Created a DICOM web viewer (Cornerstone.js) for comparing, annotating, and analyzing medical scans",
-            "Refactored and optimized architecture to improve component reuse and page load times"
-          ],
-          "stack": [
-            "React",
-            "Next.js",
-            "Redux",
-            "Cornerstone.js",
-            "React Final Form",
-            "TypeScript"
-          ]
-        }
-      },
-      {
-        "title": "Junior Frontend Developer",
-        "company": "EPAM Systems",
-        "location": "St. Peterburg, Russia",
-        "duration": "Nov 2020 – Dec 2021 (1 yr 2 mos)",
-        "details": {
-          "project": "Web application for tracking chemical shipments between research labs. The goal was to rewrite a legacy Marionette + Backbone app with modern technologies and improve performance.",
-          "achievements": [
-            "Actively contributed to the technology stack selection (React, Redux, Recoil) and architecture planning",
-            "Implemented full test coverage with Cypress (e2e) and RTL (unit tests)",
-            "Participated in the development cycle from planning to production release"
-          ],
-          "stack": [
-            "React",
-            "Redux",
-            "Recoil",
-            "Cypress",
-            "TypeScript"
-          ]
-        }
-      },
-      {
-        "title": "Intern",
-        "company": "EPAM Systems",
-        "location": "St. Peterburg, Russia",
-        "duration": "Jul 2020 – Oct 2020",
-        "details": {
-          "project": "Web app for tracking people movement within buildings.",
-          "achievements": [
-            "Expanded real-time tracking functionality using WebSockets",
-            "Unified the application architecture to support different map providers (OSM, Google Maps API)",
-            "Integrated OpenStreetMap provider"
-          ],
-          "stack": [
-            "React",
-            "Redux",
-            "Google maps API",
-            "OSM"
+            "Python",
+            "Flask",
+            "Django",
+            "Aiogram",
+            "SQLite",
+            "PostgreSQL",
+            "Docker",
+            "JWT"
           ]
         }
       }

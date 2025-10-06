@@ -13,7 +13,7 @@ const page = await browser.newPage();
 
 for (const lang of LANGS) {
   const url = `http://localhost:${PORT}/${lang}`;
-  const pdfPath = join(PDF_DIR, `CV_Vladislav_Potapov_${lang}.pdf`);
+  const pdfPath = join(PDF_DIR, `CV_Elizaveta_Suetova_${lang}.pdf`);
 
   console.log(`Generating PDF for: ${url}`);
 
